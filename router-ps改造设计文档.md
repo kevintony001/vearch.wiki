@@ -13,4 +13,5 @@
 ## 调用新gamma引擎api
 1. 插入数据的pb赋值给新gamma引擎api的入参
 2. 查询参数的pb赋值给新gamma引擎api的入参
-
+# 设计方案
+## router与ps交互模块
