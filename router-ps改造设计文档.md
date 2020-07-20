@@ -8,9 +8,9 @@
 1. 插入数据在router端进行解析并把数据赋值到pb
 2. 查询参数在router端进行解析并把数据赋值到pb
 ## 减少ps的逻辑
-1.ps端只负责调用gamma引擎api，其他逻辑放到router
-2.返回给客户端数据在router端拼装
+1. ps端只负责调用gamma引擎api，其他逻辑放到router
+2. 返回给客户端数据在router端拼装
 ## 调用新gamma引擎api
-1.插入数据的pb赋值给新gamma引擎api的入参
-2.查询参数的pb赋值给新gamma引擎api的入参
+1. 插入数据的pb赋值给新gamma引擎api的入参
+2. 查询参数的pb赋值给新gamma引擎api的入参
 
